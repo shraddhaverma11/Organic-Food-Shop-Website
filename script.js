@@ -19,7 +19,7 @@ window.onscroll = () =>{
 
 }
 
-let countDate = new Date('august 21, 2023 00:00:00').getTime();
+let countDate = new Date('january 15, 2027 00:00:00').getTime();
 
 function CountDown(){
 
