@@ -386,13 +386,13 @@ section{
 
 .deal .content .title{
     font-size: 4rem;
-    color: var(--black);
+    color: white;
 }
 
 .deal .content p{
     font-size: 1.7rem;
     padding: 1rem 0;
-    color: #333;
+    color: white;
 }
 
 .deal .content .count-down{
